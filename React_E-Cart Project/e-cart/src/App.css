@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto",sans-serif;
+}
+body{
+    background-color: aliceblue;
+}
+.navSection{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid black;
+    background-color: black;
+    color: white;
+    height: 80px;
+    
+}
+.search input{
+    border-radius: 35px;
+    width: 300px;
+    padding: 8px;
+    font-weight: 400;
+}
+
+.proSection{
+    display: flex;
+    background-color: white;
+}
+.imgBox{
+   width: 80%;
+    padding-left: 20px;
+}
+.proImage{
+    width:80%;
+    
+}
+.proTitle{
+    margin: 10px;
+}
+.subMenu ul li{
+    list-style: none;
+margin: 28px;
+margin-top: 10px;
+}
+.subMenu{
+    background-color: black;
+    color: aliceblue;
+    height: 50px;
+    background-color: gray;
+}
+.subMenu ul{
+    display: inline-flex;
+}
+.subMenu ul a{
+    text-decoration: none;
+}
+.subMenu ul li{
+    color: white;
+}
+.subMenu ul li:hover{
+cursor: pointer;
+background-color: darkgray;
+}
+.pageSection{
+    display: grid;
+    grid-template-columns: repeat(4,300px);
+    gap: 10px;
+    margin-top: 15px;
+    align-items: center;
+}
+.pageImg{
+    height: 250px;
+    width: 250px;
+
+}
+.pageImg img{
+  width: 250px;
+  height: 250px;
+  
+  
+}
+.proModel{
+    text-align: center;
+    margin-right: 50px;
+    font-weight: 600;
+    padding-top: 8px;
+}
+.indPage{
+    display: flex;
+    gap:100px;
+    margin: 100px;
+}
+.indImage img{
+    width: 500px;
+    height: 500px;
+}
+.indDetails{
+    margin-top: 70px;
+}
+.indBtn{
+    margin-top: 50px;
+    
+}
+.indBtn button{
+    padding: 15px;
+    background-color: rgb(173, 246, 246);
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 20px;
+    color: black;
+    border: 3px solid black;
+}
+.indBtn button:hover{
+    cursor:pointer;
+    background-color: rgb(80, 184, 184);
+}

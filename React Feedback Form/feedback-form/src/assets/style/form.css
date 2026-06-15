@@ -1,0 +1,46 @@
+.conatiner{
+    width: 300px;
+    margin: 30px auto;
+    text-align: center;
+    align-items: center;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+input,textarea{
+    padding: 10px;
+    font-size: 16px;
+    border: 3px solid black;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+textarea{
+    height: 100px;
+}
+h1{
+text-align: center;
+text-decoration: underline;
+color: blue;
+}
+button{
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: green;
+width: 100px;
+color: white;
+border-radius: 8px;
+margin-left: 120px;
+
+}
+.feedback-list{
+    margin-top: 20px;
+}
+.card{
+    border: 1px solid black;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+}

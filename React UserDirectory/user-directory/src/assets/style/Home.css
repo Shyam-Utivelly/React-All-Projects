@@ -1,0 +1,16 @@
+h1{
+    text-align: center;
+    text-decoration: underline;
+
+}
+.container{
+border: 2px solid black;
+display: flex;
+margin: 30px;
+align-items: center;
+justify-content: center;
+width: 200px;
+margin-left: 530px;
+background-color: black;
+color: white;
+}
